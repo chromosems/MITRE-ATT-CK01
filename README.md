@@ -3,7 +3,7 @@
 Prompting an active incident response scenario at Permalink Software, the SOC team noticed an unusual spike in traffic from one of their endpoints, communicating with a known malicious IP address. This activity was flagged by the network intrusion detection system (NIDS) and correlated with other indicators of compromise found in threat intelligence feeds.
 Your task is to use your knowledge of the MITRE ATT&CK framework and TTPs to help guide the team through identifying and reconstructing the attack kill chain. By doing so, the SOC can better understand the nature of the compromise and formulate a response plan.
 
-#SUMMARY OBJECTIVE
+# SUMMARY OBJECTIVE
 This assessment reinforced how structured frameworks like MITRE ATT&CK help SOC teams not only detect incidents but also understand the attacker’s intent, methods, and potential next steps, enabling faster response and stronger prevention strategies
 
 ## QUESTION 1
@@ -64,9 +64,9 @@ To complete the adversary's Actions on Objectives, the organization's public-fac
 I learned how to map real-world attacker actions to MITRE tactics, techniques, and sub-techniques, which helps in systematically analyzing incidents.
 Example: Reconnaissance via Nmap scanning → T1595.002 – Vulnerability Scanning.
 
--Kill Chain Reconstruction
+- Kill Chain Reconstruction
 I learned how to reconstruct an attack lifecycle step-by-step from initial compromise to final objectives.
-Example: Initial access (SQLi via sqlmap) → Privilege escalation (token impersonation) → Persistence (modifying services) → Collection (ccf32) → Exfiltration → Impact
+Example: Initial access (SQLi via sqlmap) Privilege escalation (token impersonation)  Persistence (modifying services)  Collection (ccf32)  Exfiltration  Impact
 
 - Defense Evasion Indicators
 I learned about common defense evasion tactics, such as disabling EDR/antivirus (T1562.001 – Disable or Modify Tools) and modifying service paths for persistence.
